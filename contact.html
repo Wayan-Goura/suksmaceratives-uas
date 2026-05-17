@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Suksma Creative | Web, Photo & Video</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-[#0f0f0f] text-white">
+
+<div data-include="components/navbar.html"></div>
+
+<main>
+
+<!-- HERO & SERVICES SECTION -->
+<section id="contact" class="relative bg-[#0f0f0f] py-32 overflow-hidden">
+
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[#7B68EE]/5 blur-[120px] rounded-full pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6">
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+
+            <!-- Left Side -->
+            <div class="max-w-xl">
+
+                <span class="text-[#7B68EE] font-bold tracking-[0.4em] text-[10px] mb-6 block uppercase">
+                    Connect With Us
+                </span>
+
+                <h2 class="text-5xl md:text-7xl font-black text-white tracking-tighter leading-none mb-8">
+                    Let's Start Your
+                    <span class="text-[#7B68EE]">
+                        Next Chapter.
+                    </span>
+                </h2>
+
+                <p class="text-gray-400 text-lg leading-relaxed mb-12">
+                    Whether you have a specific project in mind or just want to explore the possibilities,
+                    we’re here to help you navigate the digital landscape with precision and style.
+                </p>
+
+                <div class="space-y-8">
+
+                    <div class="flex items-center gap-6 group">
+
+                        <div class="w-14 h-14 rounded-2xl bg-white/[0.03] border border-white/5 flex items-center justify-center group-hover:border-[#7B68EE]/50 transition-all">
+                            <i class="fas fa-envelope text-[#7B68EE]"></i>
+                        </div>
+
+                        <div>
+                            <p class="text-gray-500 text-xs uppercase tracking-widest mb-1">
+                                Email Us
+                            </p>
+
+                            <p class="text-white font-bold">
+                                hello@suksmacreative.com
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-center gap-6 group">
+
+                        <div class="w-14 h-14 rounded-2xl bg-white/[0.03] border border-white/5 flex items-center justify-center group-hover:border-[#7B68EE]/50 transition-all">
+                            <i class="fab fa-whatsapp text-[#7B68EE]"></i>
+                        </div>
+
+                        <div>
+
+                            <p class="text-gray-500 text-xs uppercase tracking-widest mb-1">
+                                Quick Chat
+                            </p>
+
+                            <p class="text-white font-bold">
+                                +62 812 3456 7890
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FORM -->
+            <div class="relative">
+
+                <div class="absolute -inset-4 bg-gradient-to-tr from-[#7B68EE]/20 to-transparent blur-2xl opacity-30"></div>
+
+                <form
+                    id="contactForm"
+                    class="relative bg-white/[0.02] border border-white/10 backdrop-blur-xl p-8 md:p-12 rounded-[40px] space-y-6">
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                        <div>
+
+                            <label class="block text-gray-400 text-[10px] uppercase tracking-widest mb-3 ml-2">
+                                Full Name
+                            </label>
+
+                            <input
+                                id="name"
+                                type="text"
+                                placeholder="John Doe"
+                                class="w-full bg-white/[0.03] border border-white/5 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-[#7B68EE]/50 transition-all">
+
+                        </div>
+
+                        <div>
+
+                            <label class="block text-gray-400 text-[10px] uppercase tracking-widest mb-3 ml-2">
+                                Email Address
+                            </label>
+
+                            <input
+                                id="email"
+                                type="email"
+                                placeholder="john@example.com"
+                                class="w-full bg-white/[0.03] border border-white/5 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-[#7B68EE]/50 transition-all">
+
+                        </div>
+
+                    </div>
+
+                    <div>
+
+                        <label class="block text-gray-400 text-[10px] uppercase tracking-widest mb-3 ml-2">
+                            Subject
+                        </label>
+
+                        <select
+                            id="subject"
+                            class="w-full bg-white/[0.03] border border-white/5 rounded-2xl px-6 py-4 text-gray-400 focus:outline-none focus:border-[#7B68EE]/50 transition-all appearance-none">
+
+                            <option>Web Development</option>
+                            <option>Visual Production</option>
+                            <option>Branding & Design</option>
+                            <option>General Inquiry</option>
+
+                        </select>
+
+                    </div>
+
+                    <div>
+
+                        <label class="block text-gray-400 text-[10px] uppercase tracking-widest mb-3 ml-2">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            rows="4"
+                            placeholder="Tell us about your vision..."
+                            class="w-full bg-white/[0.03] border border-white/5 rounded-2xl px-6 py-4 text-white focus:outline-none focus:border-[#7B68EE]/50 transition-all resize-none"></textarea>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="w-full py-6 bg-[#7B68EE] text-white font-black uppercase text-xs tracking-[0.3em] rounded-2xl hover:shadow-[0_0_30px_#7B68EE] transition-all duration-500">
+
+                        Send Inquiry
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+<section class="py-32 bg-[#0f0f0f] border-t border-white/5">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center max-w-2xl mx-auto mb-20">
+
+            <h2 class="text-4xl font-black text-white tracking-tighter mb-6">
+                Common Questions.
+            </h2>
+
+            <p class="text-gray-500">
+                Everything you need to know about starting a project with Suksma Creative.
+            </p>
+
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <div class="p-8 bg-white/[0.01] border border-white/5 rounded-[30px] hover:border-[#7B68EE]/30 transition-all group">
+                <h4 class="text-white font-bold mb-4 flex items-center gap-3">
+                    <span class="w-1.5 h-1.5 bg-[#7B68EE] rounded-full"></span>
+                    How long does a project typically take?
+                </h4>
+
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Timeline varies depending on the complexity.
+                </p>
+            </div>
+
+            <div class="p-8 bg-white/[0.01] border border-white/5 rounded-[30px] hover:border-[#7B68EE]/30 transition-all group">
+                <h4 class="text-white font-bold mb-4 flex items-center gap-3">
+                    <span class="w-1.5 h-1.5 bg-[#7B68EE] rounded-full"></span>
+                    Do you offer international services?
+                </h4>
+
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Absolutely.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<div data-include="components/footer.html"></div>
+
+<script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script src="js/script.js"></script>
+
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+const name=document.getElementById("name").value.trim();
+const email=document.getElementById("email").value.trim();
+const subject=document.getElementById("subject").value;
+const message=document.getElementById("message").value.trim();
+
+if(!name || !email || !message){
+
+alert("Please complete all fields");
+
+return;
+
+}
+
+const text=`Halo Suksma Creatives,
+
+Saya tertarik menggunakan jasa Anda.
+
+Nama: ${name}
+Email: ${email}
+Layanan: ${subject}
+
+Pesan:
+${message}
+
+Terima kasih`;
+
+const whatsapp=`https://wa.me/62881037757134?text=${encodeURIComponent(text)}`;
+
+window.open(whatsapp,"_blank");
+
+});
+
+</script>
+
+</body>
+</html>

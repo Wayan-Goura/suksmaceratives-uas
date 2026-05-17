@@ -1,0 +1,91 @@
+/* NAVBAR */
+.navbar {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.9);
+}
+.navbar-brand {
+  font-size: 22px;
+  letter-spacing: -0.5px;
+}
+
+.nav-link {
+  color: #111;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  color: #2563eb;
+}
+
+/* BUTTON */
+.btn-primary {
+  background: #2563eb;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+/* hero section home */
+/* HERO */
+.hero {
+  min-height: 100vh;
+  padding-top: 140px;
+  background: linear-gradient(to bottom, #f8fafc, #e2e8f0);
+  position: relative;
+  overflow: hidden;
+}
+
+/* BLUR BACKGROUND */
+.blur-bg {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(59,130,246,0.5), transparent 70%);
+  filter: blur(120px);
+  z-index: 1;
+  transition: 1s;
+}
+
+/* GLASS CARD */
+.glass-card {
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(20px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: left;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.glass-card:hover {
+  transform: translateY(-10px);
+  -webkit-transform: translateY(-10px);
+  -moz-transform: translateY(-10px);
+  -ms-transform: translateY(-10px);
+  -o-transform: translateY(-10px);
+}
+
+/* section1 */
+/* Sembunyikan scrollbar bawaan */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Efek Bintik-Bintik (Halftone) */
+.bg-halftone {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 0);
+    background-size: 24px 24px;
+    mask-image: linear-gradient(to bottom, black 70%, transparent);
+    -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent);
+}
+
+/* Cursor state */
+.cursor-grab { cursor: grab; }
+.cursor-grabbing { cursor: grabbing; }
